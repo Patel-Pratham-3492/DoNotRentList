@@ -26,7 +26,7 @@ export default function Content() {
   // Fetch data
   const fetchData = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/donotrent");
+      const res = await fetch("https://donotrentlistserver.onrender.com/api/donotrent");
       const result = await res.json();
       setData(result);
     } catch (err) {
@@ -73,7 +73,7 @@ export default function Content() {
     setAddStatus(null);
 
     try {
-      const res = await fetch("http://localhost:5000/api/donotrent", {
+      const res = await fetch("https://donotrentlistserver.onrender.com/api/donotrent", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(addForm),
@@ -111,7 +111,7 @@ export default function Content() {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/donotrent/${currentRow._id}`,
+        `https://donotrentlistserver.onrender.com/api/donotrent/${currentRow._id}`,
         {
           method: "PUT",
           headers: { "Content-Type": "application/json" },
@@ -145,7 +145,7 @@ export default function Content() {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/donotrent/name/${encodeURIComponent(
+        `https://donotrentlistserver.onrender.com/api/donotrent/name/${encodeURIComponent(
           currentRow.Name
         )}`,
         {
