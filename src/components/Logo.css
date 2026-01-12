@@ -1,0 +1,90 @@
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 160px 0 20px 0;
+  padding: 0 20px; /* small padding for mobile */
+  box-sizing: border-box;
+}
+
+.logo-title {
+  font-family: "Style Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 8rem; /* keep DR large */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.logo-d {
+  color: #ffffff;
+}
+
+.logo-r {
+  color: #7c3aed;
+  margin-left: -1.7rem;
+}
+
+.logo-slogan {
+  font-family: "Outfit", sans-serif;
+  font-weight: 500;
+  font-size: 1.2rem;
+  color: #ffffff;
+  max-width: 700px;
+  margin-top: 20px;
+  line-height: 1.5;
+  text-align: center; /* centered under DR */
+}
+
+.logo-slogan .highlight {
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+/* Responsive Spacer */
+.logo-spacer {
+  height: 50vh;
+  max-height: 200px;
+  min-height: 50px; /* ensure small gap on tiny screens */
+}
+
+/* Responsive Media Queries */
+
+/* Medium screens (tablets) */
+@media (max-width: 1024px) {
+  .logo-slogan {
+    font-size: 1.1rem;
+    max-width: 600px;
+  }
+  .logo-spacer {
+    height: 40vh;
+    max-height: 180px;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 768px) {
+  .logo-slogan {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+  .logo-spacer {
+    height: 30vh;
+    max-height: 150px;
+  }
+}
+
+/* Extra small screens (very small phones) */
+@media (max-width: 480px) {
+  .logo-slogan {
+    font-size: 0.9rem;
+    max-width: 95%;
+    line-height: 1.4;
+  }
+  .logo-spacer {
+    height: 20vh;
+    max-height: 120px;
+  }
+}

@@ -1,0 +1,13 @@
+html, body {
+  margin: 0;
+  background: radial-gradient(
+    circle at top,
+    #1a103d,
+    #0b0b12 60%
+  );
+  min-height: 100%;
+  overflow-x: hidden;
+  color: #ede9fe;
+  font-family: "Inter", system-ui, sans-serif;
+}
+

@@ -1,0 +1,106 @@
+.working-section {
+  padding: 10px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Title */
+.working-title {
+  text-align: center;
+  font-family: "Orbitron", sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 70px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 2.8s ease;
+  background: linear-gradient(90deg, #7c3aed, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.working-title.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Steps */
+.working-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Cards */
+.working-card {
+  background: rgba(15, 12, 30, 0.8);
+  border: 1px solid rgba(124, 58, 237, 0.25);
+  border-radius: 18px;
+  padding: 35px 30px;
+  backdrop-filter: blur(14px);
+  text-align: center;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.working-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delays */
+.delay-1 { transition-delay: 0.2s; }
+.delay-2 { transition-delay: 0.4s; }
+.delay-3 { transition-delay: 0.6s; }
+
+/* Icons */
+.icon {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+}
+
+/* Card text */
+.working-card h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.3rem;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.working-card p {
+  font-family: "Outfit", sans-serif;
+  color: #e5e5e5;
+  line-height: 1.6;
+}
+
+/* CTA */
+.working-cta {
+  margin-top: 60px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.working-cta.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.8s;
+}
+
+.cta-btn {
+  background: linear-gradient(90deg, #7c3aed, #a78bfa);
+  border: none;
+  color: white;
+  padding: 14px 40px;
+  font-size: 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: "Outfit", sans-serif;
+  box-shadow: 0 0 25px rgba(124, 58, 237, 0.6);
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+}
